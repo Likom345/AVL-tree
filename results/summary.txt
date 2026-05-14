@@ -1,0 +1,11 @@
+AVL tree experiment summary
+Seed: 20260513
+Initial generated values: 10000
+Search operations: 100
+Delete operations: 1000
+Final size: 9000
+Final tree height: 16
+
+insert: count=10000, avg_time_ns=2879.68, avg_operations=139.76, avg_rotations=0.7041, success=10000
+search: count=100, avg_time_ns=2140.00, avg_operations=36.74, avg_rotations=0.0000, success=100
+delete: count=1000, avg_time_ns=1702.70, avg_operations=143.07, avg_rotations=0.3830, success=1000
